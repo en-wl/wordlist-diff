@@ -39470,7 +39470,7 @@
 
 60 [extra] 80: blueshift <n>: blueshifts
 
-60 [extra]: blueshift <v>: blueshifted, blueshifts, blueshifting
+60 [extra]: blueshift <v>: blueshifted, blueshifting, blueshifts
 
 80: blueshifted
 
@@ -229966,7 +229966,7 @@
 
 70 [3of6]: MOD <n/abbr>
 
-50 hacker: mod <v>: modded, modding, mod
+50 hacker: mod <v>: modded, modding, mods
 
 80: modacrylic <n>: modacrylics
 
@@ -304446,7 +304446,7 @@
 60 [extra] 70 [5d+2a] 80: _v: - <n>
 ## Compound variant levels are a best guess based on freq and other related info.
 
-60 [extra]: redshift <v>: redshifted, redshifts, redshifting
+60 [extra]: redshift <v>: redshifted, redshifting, redshifts
 
 80: _: redshifted
 80: _V: red-shifted
@@ -323831,7 +323831,7 @@
 
 40: school district <n>: school districts
 
-60 CA [coca] 60 US [coca]: schooler <n>: schoolers, schooler
+60 CA [coca] 60 US [coca]: schooler <n>: schoolers, schooler's
 
 85 [ukacd]: schoolery <n>
 
@@ -376138,8 +376138,8 @@
 60 [extra]: A Z: tokenization <n>
 60 [extra]: B: tokenisation <n>
 
-60 [extra]: A Z: tokenize <v>: tokenizes, tokenized, tokenizing
-60 [extra]: B: tokenise <v>: tokenises, tokenised, tokenising
+60 [extra]: A Z: tokenize <v>: tokenized, tokenizing, tokenizes
+60 [extra]: B: tokenise <v>: tokenised, tokenising, tokenises
 
 70 [extra]: A Z: tokenizer <n>: tokenizers, tokenizer's
 70 [extra]: B: tokeniser <n>: tokenisers, tokeniser's
