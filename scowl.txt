@@ -340704,7 +340704,7 @@
 
 80 [moby]: Sneads <n/place>
 
-35: sneak <n_v>: (sneaked | ~: snuck), sneaking, sneaks, sneak's
+35: sneak <n_v>: (sneaked | .: snuck), sneaking, sneaks, sneak's
 
 35: sneak <aj>
 

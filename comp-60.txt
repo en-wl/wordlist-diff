@@ -122,9 +122,10 @@ New words, in 2of12id, but marked as a variant:
   mown
   narcissi
   shorn
+  snuck
   strived
   sunburnt
-total: 10
+total: 11
 
 New words, upper:
   Black
