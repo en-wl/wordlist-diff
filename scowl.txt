@@ -375266,17 +375266,15 @@
 
 35: A C: tire <n> {wheel}: tire's
 35: B: tyre <n> {wheel}: tyre's
-35 [ukfreq] 60: A C: - <n> {wheel}
+35 [ukfreq] 60: A C: - <n> {wheel}: tires
 35 [ukfreq] 60: B: - <n> {wheel}: tyres
-
-35: A C: tire <v> {wheel}
-35: B: tyre <v> {wheel} # fixme: lemma_rank originally "-"
-80: A C: - <v> {wheel}
-80: B: - <v> {wheel}: tyred, tyring, tyres
 
 50 [name] 70 [5d+2a] [moby]: Tyre <n/name?>: Tyre's
 
-35: A B: tired <aj>: tireder, tiredest
+80: A C: tire <v> {wheel}: tired, tiring, tires
+80: B: tyre <v> {wheel}: tyred, tyring, tyres
+
+35: A B: tired <aj> {exhausted}: tireder, tiredest
 
 60: tiredly <av>
 
